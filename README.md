@@ -1,9 +1,9 @@
 ## hi!, tomás here 
 
 ### about me 
-I'm a 5th year Software Engineering student at the [Pontifical Catholic University of Chile](https://www.uc.cl/). I love to learn and challenge myself, and have a passion for gaming, cooking and photography, though the results of that last one rarely see the light of day. Still obsessed with coffee.
+i'm a 5th year software engineering student at the [pontifical catholic university of chile](https://www.uc.cl/). i love to learn and challenge myself, and have a passion for gaming, cooking and photography, though the results of that last one rarely see the light of day. still obsessed with coffee.
 
-Currently working on some personal projects =]
+currently working on some personal projects
 
 ### contact
 [![tomasjacksonmu@gmail.com](https://img.shields.io/badge/-tomasjacksonmu%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tomasjacksonmu@gmail.com)
